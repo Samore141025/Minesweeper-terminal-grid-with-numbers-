@@ -1,0 +1,20 @@
+# Python Byte-compiled
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Environments
+venv/
+ENV/
+.env
+
+# Workspace files
+.gemini/
+.vscode/
+.idea/
+*.swp
+*.bak
